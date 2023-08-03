@@ -18,4 +18,4 @@ EventOrange is an Eventbrite clone. EventOrange is a platform for creating, atte
   * Events will have categories that users can filter by
 ### 6. Bookmark events (2 days)
   * Users can bookmark events without RSVP'ing and save these for later
-### Production README (0.5 days)
+### 7. Production README (0.5 days)
