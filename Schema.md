@@ -49,4 +49,5 @@
 * `belongs_to :user`
 
 BONUS
+
 Will add categories and link them to events. Each event will have one category but a category can be linked to many events. Might be a `has_one` and `has_many` relationship. Categories will be optional.
