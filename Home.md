@@ -6,7 +6,7 @@ Welcome to the EventOrange wiki!
 
 + [MVP Feature List](mvp-feature-list)
 + [Schema](schema)
-+ [Routes](routes)
 + [Sample State](sample-state)
-+ [Component Hierarchy](component-hierarchy)
++ [Backend Routes](backend)
++ [Front End Routes and Components](frontend)
 + [Wireframes](wireframes)
