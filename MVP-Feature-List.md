@@ -14,8 +14,10 @@ EventOrange is an Eventbrite clone. EventOrange is a platform for creating, atte
   * Logged in users can RSVP to events
   * Logged in users can view events they are attending
   * Number of RSVPs will be displayed for an event
+  * User can delete RSVPs if they change their mind
 ### 5. Categories (2 days)
-  * Events will have categories that users can filter by
+  * Events will have categories that users can filter by. Categories are optional for events.
 ### 6. Bookmark events (2 days)
   * Users can bookmark events without RSVP'ing and save these for later
+  * Users can toggle the bookmark so it can be deleted and recreated
 ### 7. Production README (0.5 days)
