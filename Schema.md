@@ -67,8 +67,6 @@
 * `belongs_to :event`
 * `belongs_to :user`
 
-BONUS
-
 ## `categories`
 | column name | data type | details |
 | - | - | - |
