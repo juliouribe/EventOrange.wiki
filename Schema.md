@@ -32,6 +32,7 @@
 * index on `host_id`
 * `belongs_to :host`
 * `has_many :rsvps`
+* events can be edited and deleted
 
 ## `rsvps`
 | column name | data type | details
@@ -47,7 +48,9 @@
 * index on `[:event_id, :user_id], unique: true`
 * `belongs_to :event`
 * `belongs_to :user`
+* rsvps can be deleted. A user will toggle if they are attending.
 
 BONUS
 
-Will add categories and link them to events. Each event will have one category but a category can be linked to many events. Might be a `has_one` and `has_many` relationship. Categories will be optional.
+* I will add categories and link them to events. Each event will have one category but a category can be linked to many events. Might be a `has_one` and `has_many` relationship. Categories will be optional for events.
+* I will add bookmarks so Users can bookmark events they are interested in. It'll be a toggle feature that can be added and deleted.
