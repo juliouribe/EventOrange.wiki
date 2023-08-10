@@ -29,6 +29,7 @@
 | `category_id` | integer | indexed, foreign key |
 | `start_time` | datetime | not null |
 | `end_time` | datetime | |
+| `location` | text | not null |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
