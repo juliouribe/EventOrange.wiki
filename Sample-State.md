@@ -1,3 +1,4 @@
+```
 {
   entities: {
     events: {
@@ -82,3 +83,4 @@
   },
   session: { currentUserId: 3 }
 }
+```
