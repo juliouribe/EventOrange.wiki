@@ -8,5 +8,5 @@ Welcome to the EventOrange wiki!
 + [Schema](schema)
 + [Sample State](sample-state)
 + [Backend Routes](backend)
-+ [Front End Routes and Components](frontend)
++ [Front End Routes and Components](frontend-routes-and-components)
 + [Wireframes](wireframes)
