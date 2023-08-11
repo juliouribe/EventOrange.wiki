@@ -12,7 +12,7 @@
 
 ### `events`
 * `GET /api/events` - Return all events
-* `GET /api/events/:user_id` - Return all events hosted by user
+* `GET /api/events/:event_id` - Return specific information for event
 * `POST /api/events` - Create a new event
 * `PATCH /api/events/:event_id` - Edit owned event, requires host login.
 * `DELETE /api/events/:event_id` - Delete an owned event, requires host login.
