@@ -1,5 +1,5 @@
 # Frontend Routes
-* `/`, `/events`
+* `/`
   * `Main`
   * `EventIndex`
     * `EventItem`
@@ -13,6 +13,7 @@
   * `EventForm`
 * `/events/:eventId/edit`
   * `EventForm`
+NOTE: Consider breaking up into two tabs: hosted, rsvp/bookmarked?
 * `/user/:userId`
   * `ProfileComponent`
   * `EventIndex`
