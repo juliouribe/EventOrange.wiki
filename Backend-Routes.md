@@ -23,8 +23,9 @@
 
 ### `bookmarks`
 * `POST /api/bookmark` - Create a bookmark. Requires user login
-* `DELETE /api/bookmark` - Delete a bookmark. Requires user login
+* `DELETE /api/bookmark/:bookmark_id` - Delete a bookmark. Requires user login
 
 ### `categories`
+* `GET /api/category` - Get all categories
 * `POST /api/category` - Create a category
-* `DELETE /api/category` - Delete a category
+* `DELETE /api/category/category_id` - Delete a category
