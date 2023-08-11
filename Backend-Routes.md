@@ -19,7 +19,7 @@
 
 ### `rsvp`
 * `POST /api/rsvp` - Create a RSVP. Requires user login
-* `DELETE /api/events` - Delete a RSVP. Requires user login
+* `DELETE /api/rsvp/:rsvp_id` - Delete a RSVP. Requires user login
 
 ### `bookmarks`
 * `POST /api/bookmark` - Create a bookmark. Requires user login
