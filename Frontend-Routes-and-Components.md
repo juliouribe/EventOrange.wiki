@@ -12,7 +12,6 @@
 * `/events/new`
   * `EventForm`
 * `/events/:eventId/edit`
-  * `EventShow`
   * `EventForm`
 * `/user/:userId`
   * `ProfileComponent`
