@@ -38,7 +38,7 @@
 * index on `category_id`
 * `belongs_to :host`
 * `has_many :rsvps`
-* `has_one :category` optional
+* `belongs_to :category` optional
 
 ## `rsvps`
 | column name | data type | details
