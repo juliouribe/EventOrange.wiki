@@ -37,7 +37,6 @@
     },
     currentUser: {
       id: 3,
-      username: "juliofoolio",
       email: "juliofoolio@gmail.com",
     },
     rsvps: {
