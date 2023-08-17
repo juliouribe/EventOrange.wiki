@@ -25,6 +25,7 @@
 | `title` | string | not null, indexed, unique |
 | `body` | text | not null |
 | `host_id` | integer | not null, indexed, foreign key |
+| `location` | text | not null |
 | `capacity` | integer | not null |
 | `category_id` | integer | indexed, foreign key |
 | `start_time` | datetime | not null |
