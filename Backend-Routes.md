@@ -17,9 +17,9 @@
 * `PATCH /api/events/:event_id` - Edit owned event, requires host login.
 * `DELETE /api/events/:event_id` - Delete an owned event, requires host login.
 
-### `rsvp`
-* `POST /api/rsvp` - Create a RSVP. Requires user login
-* `DELETE /api/rsvp/:rsvp_id` - Delete a RSVP. Requires user login
+### `tickets`
+* `POST /api/tickets` - Create a RSVP. Requires user login
+* `DELETE /api/tickets/:ticket_id` - Delete a RSVP. Requires user login
 
 ### `bookmarks`
 * `POST /api/bookmark` - Create a bookmark. Requires user login
