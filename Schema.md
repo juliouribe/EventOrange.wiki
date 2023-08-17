@@ -37,6 +37,7 @@
 * index on `host_id`
 * index on `category_id`
 * `belongs_to :host`
+* `has_one_attached :photo`
 * `has_many :tickets`
 * `belongs_to :category` optional
 
