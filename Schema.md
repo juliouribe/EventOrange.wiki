@@ -57,7 +57,7 @@
 * `belongs_to :event`
 * `belongs_to :user`
 
-## `bookmarks`
+## `likes`
 | column name | data type | details
 | - | - | - |
 | `id` | bigint | not null, primary key |
